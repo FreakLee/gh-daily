@@ -5616,6 +5616,26 @@
         "https://36kr.com/newsflashes/4088009622665860?f=rss"
       ],
       "url": "tech/archive/2026-11-28.html"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/elementalsouls/Claude-BugHunter",
+        "https://github.com/mjmirza/app-store-compliance",
+        "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+        "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+        "https://github.com/p-e-w/heretic/issues/601",
+        "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+        "https://huggingface.co/papers/2611.34457",
+        "https://huggingface.co/papers/2611.28732",
+        "https://arxiv.org/abs/2611.34934v1",
+        "https://sspai.com/post/119651",
+        "https://sspai.com/post/119686",
+        "https://36kr.com/p/4089391855991424?f=rss"
+      ],
+      "url": "tech/archive/2026-11-29.html"
     }
   ]
 }
