@@ -5694,6 +5694,24 @@
         "https://36kr.com/newsflashes/4092905128428292?f=rss"
       ],
       "url": "tech/archive/2026-12-01.html"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/google-labs-code/stitch-skills",
+        "https://cirg.org/statements/1/",
+        "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+        "https://www.crowdgpt.net/",
+        "https://huggingface.co/papers/2611.37452",
+        "https://huggingface.co/papers/2611.41506",
+        "https://arxiv.org/abs/2611.41910v1",
+        "https://sspai.com/post/119862",
+        "https://sspai.com/post/119848",
+        "https://36kr.com/p/4093776689545991?f=rss"
+      ],
+      "url": "tech/archive/2026-12-02.html"
     }
   ]
 }
