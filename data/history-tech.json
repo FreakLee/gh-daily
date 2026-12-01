@@ -5675,6 +5675,25 @@
         "https://36kr.com/newsflashes/4091992933464710?f=rss"
       ],
       "url": "tech/archive/2026-11-30.html"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/nginx/nginx",
+        "https://github.com/openvinotoolkit/openvino",
+        "https://github.com/QuixiAI/nvdriver",
+        "https://twitter.com/justalexoki/status/2127397764250456277",
+        "https://weights-as-code.pages.dev/",
+        "https://huggingface.co/papers/2611.34646",
+        "https://huggingface.co/papers/2611.37561",
+        "https://arxiv.org/abs/2611.37955v1",
+        "https://sspai.com/post/119811",
+        "https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days",
+        "https://36kr.com/newsflashes/4092905128428292?f=rss"
+      ],
+      "url": "tech/archive/2026-12-01.html"
     }
   ]
 }

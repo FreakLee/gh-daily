@@ -4811,6 +4811,21 @@
         "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
       ],
       "url": "finance/archive/2026-11-30.html"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "finance",
+      "mode": "daily",
+      "items": [
+        "https://wallstreetcn.com/articles/3787030",
+        "https://wallstreetcn.com/articles/3786985",
+        "https://wallstreetcn.com/articles/3787028",
+        "https://wallstreetcn.com/articles/3787027",
+        "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+        "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+        "https://www.cnbc.com/2026/11/30/us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan.html"
+      ],
+      "url": "finance/archive/2026-12-01.html"
     }
   ]
 }
