@@ -5729,6 +5729,24 @@
         "https://36kr.com/newsflashes/4094323572704001?f=rss"
       ],
       "url": "tech/archive/2026-12-02.html"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/mvanhorn/last30days-skill",
+        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+        "https://deepmind.google/models/gemma/cellgemma/",
+        "https://huggingface.co/papers/2612.01153",
+        "https://huggingface.co/papers/2611.39630",
+        "https://arxiv.org/abs/2612.02456v1",
+        "https://sspai.com/post/119918",
+        "https://sspai.com/post/84574",
+        "https://36kr.com/newsflashes/4095083650728706?f=rss"
+      ],
+      "url": "tech/archive/2026-12-03.html"
     }
   ]
 }
