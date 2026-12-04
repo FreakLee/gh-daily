@@ -5784,6 +5784,25 @@
         "https://36kr.com/newsflashes/4097161179710720?f=rss"
       ],
       "url": "tech/archive/2026-12-04.html"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/obra/superpowers",
+        "https://github.com/jingyaogong/minimind",
+        "https://openeurollm.eu/blog/prelude-announcement",
+        "https://blog.cloudflare.com/project-quantum-leap/",
+        "https://www.superlogical.com/updates/rex-available-to-everyone",
+        "https://huggingface.co/papers/2612.04362",
+        "https://huggingface.co/papers/2612.01618",
+        "https://arxiv.org/abs/2612.04361v1",
+        "https://sspai.com/post/119984",
+        "https://sspai.com/post/119988",
+        "https://36kr.com/newsflashes/4097215036212224?f=rss"
+      ],
+      "url": "tech/archive/2026-12-04.html"
     }
   ]
 }
