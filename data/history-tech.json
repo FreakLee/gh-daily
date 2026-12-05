@@ -5803,6 +5803,26 @@
         "https://36kr.com/newsflashes/4097215036212224?f=rss"
       ],
       "url": "tech/archive/2026-12-04.html"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/mattpocock/skills",
+        "https://github.com/TauricResearch/TradingAgents",
+        "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "https://an.dywa.ng/ecc.html",
+        "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+        "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+        "https://huggingface.co/papers/2612.05810",
+        "https://huggingface.co/papers/2611.41408",
+        "https://arxiv.org/abs/2612.06322v1",
+        "https://sspai.com/post/120038",
+        "https://sspai.com/post/119145",
+        "https://36kr.com/newsflashes/4097920445662213?f=rss"
+      ],
+      "url": "tech/archive/2026-12-05.html"
     }
   ]
 }
