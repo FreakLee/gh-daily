@@ -5823,6 +5823,26 @@
         "https://36kr.com/newsflashes/4097920445662213?f=rss"
       ],
       "url": "tech/archive/2026-12-05.html"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/VoltAgent/awesome-design-md",
+        "https://github.com/unslothai/unsloth",
+        "https://github.com/Alishahryar1/free-claude-code",
+        "https://tornikeo.com/your-attention-costs-100k/",
+        "https://www.anthropic.com/news/joint-statement-cryptography",
+        "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+        "https://huggingface.co/papers/2612.06318",
+        "https://huggingface.co/papers/2611.38866",
+        "https://arxiv.org/abs/2612.06321v1",
+        "https://sspai.com/prime/story/inside-release-notes-261205",
+        "https://sspai.com/post/120053",
+        "https://36kr.com/p/4099304593163523?f=rss"
+      ],
+      "url": "tech/archive/2026-12-06.html"
     }
   ]
 }
