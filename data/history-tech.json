@@ -5862,6 +5862,26 @@
         "https://36kr.com/newsflashes/4101375933367559?f=rss"
       ],
       "url": "tech/archive/2026-12-07.html"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/Niko1221/Strata",
+        "https://github.com/RinDig/icm-architect",
+        "https://github.com/thesysdev/openui",
+        "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+        "https://huggingface.co/papers/2612.04464",
+        "https://huggingface.co/papers/2612.07395",
+        "https://arxiv.org/abs/2612.07984v1",
+        "https://sspai.com/post/120120",
+        "https://sspai.com/post/103701",
+        "https://36kr.com/newsflashes/4101874577671170?f=rss"
+      ],
+      "url": "tech/archive/2026-12-07.html"
     }
   ]
 }
