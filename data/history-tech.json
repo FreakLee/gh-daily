@@ -5843,6 +5843,25 @@
         "https://36kr.com/p/4099304593163523?f=rss"
       ],
       "url": "tech/archive/2026-12-06.html"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/RinDig/icm-architect",
+        "https://github.com/Niko1221/Strata",
+        "https://github.com/thesysdev/openui",
+        "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "https://huggingface.co/papers/2612.04874",
+        "https://huggingface.co/papers/2612.04123",
+        "https://arxiv.org/abs/2612.06319v1",
+        "https://sspai.com/post/119330",
+        "https://36kr.com/newsflashes/4101375933367559?f=rss"
+      ],
+      "url": "tech/archive/2026-12-07.html"
     }
   ]
 }

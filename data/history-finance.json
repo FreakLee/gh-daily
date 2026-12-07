@@ -4948,6 +4948,21 @@
         "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
       ],
       "url": "finance/archive/2026-12-06.html"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "finance",
+      "mode": "daily",
+      "items": [
+        "https://wallstreetcn.com/articles/3787459",
+        "https://wallstreetcn.com/articles/3787457",
+        "https://wallstreetcn.com/articles/3787359",
+        "https://wallstreetcn.com/articles/3787451",
+        "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+        "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
+        "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
+      ],
+      "url": "finance/archive/2026-12-07.html"
     }
   ]
 }
