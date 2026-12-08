@@ -5902,6 +5902,26 @@
         "https://36kr.com/newsflashes/4102772587480578?f=rss"
       ],
       "url": "tech/archive/2026-12-08.html"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/rohitg00/ai-engineering-from-scratch",
+        "https://github.com/magnitudedev/magnitude",
+        "https://github.com/ruvnet/ruflo",
+        "https://news.ycombinator.com/item?id=50798828",
+        "https://news.ycombinator.com/item?id=50797973",
+        "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+        "https://huggingface.co/papers/2612.11222",
+        "https://huggingface.co/papers/2612.10935",
+        "https://arxiv.org/abs/2612.11716v1",
+        "https://sspai.com/post/120201",
+        "https://sspai.com/post/120162",
+        "https://36kr.com/newsflashes/4103437985859078?f=rss"
+      ],
+      "url": "tech/archive/2026-12-08.html"
     }
   ]
 }
