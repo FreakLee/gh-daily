@@ -5882,6 +5882,26 @@
         "https://36kr.com/newsflashes/4101874577671170?f=rss"
       ],
       "url": "tech/archive/2026-12-07.html"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/tt-a1i/archify",
+        "https://github.com/magnitudedev/magnitude",
+        "https://github.com/lukasz-madon/awesome-remote-job",
+        "https://news.ycombinator.com/item?id=50798828",
+        "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+        "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+        "https://huggingface.co/papers/2612.05699",
+        "https://huggingface.co/papers/2612.04855",
+        "https://arxiv.org/abs/2612.07980v1",
+        "https://sspai.com/post/120157",
+        "https://sspai.com/post/120108",
+        "https://36kr.com/newsflashes/4102772587480578?f=rss"
+      ],
+      "url": "tech/archive/2026-12-08.html"
     }
   ]
 }

@@ -4978,6 +4978,21 @@
         "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html"
       ],
       "url": "finance/archive/2026-12-07.html"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "finance",
+      "mode": "daily",
+      "items": [
+        "https://wallstreetcn.com/articles/3787543",
+        "https://wallstreetcn.com/articles/3787480",
+        "https://wallstreetcn.com/articles/3787544",
+        "https://wallstreetcn.com/articles/3787541",
+        "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+        "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+        "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
+      ],
+      "url": "finance/archive/2026-12-08.html"
     }
   ]
 }
