@@ -5922,6 +5922,26 @@
         "https://36kr.com/newsflashes/4103437985859078?f=rss"
       ],
       "url": "tech/archive/2026-12-08.html"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/BitterSecurity/Decepticon",
+        "https://github.com/jesdga95/basalt",
+        "https://github.com/jackwener/OpenCLI",
+        "https://news.ycombinator.com/item?id=50805617",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+        "https://huggingface.co/papers/2612.10884",
+        "https://huggingface.co/papers/2612.09775",
+        "https://arxiv.org/abs/2612.11717v1",
+        "https://sspai.com/post/120065",
+        "https://sspai.com/post/120177",
+        "https://36kr.com/p/4104239164556802?f=rss"
+      ],
+      "url": "tech/archive/2026-12-09.html"
     }
   ]
 }
