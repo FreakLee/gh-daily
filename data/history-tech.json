@@ -5942,6 +5942,26 @@
         "https://36kr.com/p/4104239164556802?f=rss"
       ],
       "url": "tech/archive/2026-12-09.html"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/mksglu/context-mode",
+        "https://github.com/hindsightai/hindsight",
+        "https://github.com/BitterSecurity/Decepticon",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "https://news.ycombinator.com/item?id=50808749",
+        "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+        "https://huggingface.co/papers/2612.09310",
+        "https://huggingface.co/papers/2612.13005",
+        "https://arxiv.org/abs/2612.13684v1",
+        "https://sspai.com/post/120244",
+        "https://sspai.com/post/120224",
+        "https://36kr.com/newsflashes/4104875979867656?f=rss"
+      ],
+      "url": "tech/archive/2026-12-09.html"
     }
   ]
 }
