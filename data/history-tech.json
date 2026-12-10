@@ -5982,6 +5982,26 @@
         "https://36kr.com/newsflashes/4105631400068865?f=rss"
       ],
       "url": "tech/archive/2026-12-10.html"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/NousResearch/hermes-agent",
+        "https://github.com/koala73/worldmonitor",
+        "https://github.com/XiaomingX/ai-money-maker-handbook",
+        "https://soghoian.net/blog/internet-needs-new-locks/",
+        "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+        "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+        "https://huggingface.co/papers/2612.11463",
+        "https://huggingface.co/papers/2612.15097",
+        "https://arxiv.org/abs/2612.15491v1",
+        "https://sspai.com/post/117393",
+        "https://sspai.com/post/93614",
+        "https://36kr.com/p/4104670314006277?f=rss"
+      ],
+      "url": "tech/archive/2026-12-10.html"
     }
   ]
 }
