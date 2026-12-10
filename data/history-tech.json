@@ -5962,6 +5962,26 @@
         "https://36kr.com/newsflashes/4104875979867656?f=rss"
       ],
       "url": "tech/archive/2026-12-09.html"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/PurpleDoubleD/locally-uncensored",
+        "https://github.com/ethanplusai/sellbird",
+        "https://github.com/XiaomingX/ai-money-maker-handbook",
+        "https://github.com/google/anneal",
+        "https://soghoian.net/blog/internet-needs-new-locks/",
+        "https://twitter.com/i/trending/2130681329087906197",
+        "https://huggingface.co/papers/2612.11698",
+        "https://huggingface.co/papers/2612.12225",
+        "https://arxiv.org/abs/2612.13678v1",
+        "https://sspai.com/post/120073",
+        "https://sspai.com/post/120249",
+        "https://36kr.com/newsflashes/4105631400068865?f=rss"
+      ],
+      "url": "tech/archive/2026-12-10.html"
     }
   ]
 }
