@@ -6021,6 +6021,26 @@
         "https://36kr.com/newsflashes/4107058756797955?f=rss"
       ],
       "url": "tech/archive/2026-12-11.html"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/DietrichGebert/ponytail",
+        "https://github.com/cloudflare/security-audit-skill",
+        "https://github.com/xtool-org/xtool",
+        "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+        "https://www.ff.bio/ui/evangelion",
+        "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+        "https://huggingface.co/papers/2612.17181",
+        "https://huggingface.co/papers/2612.17246",
+        "https://arxiv.org/abs/2612.17347v1",
+        "https://sspai.com/post/120420",
+        "https://sspai.com/post/84834",
+        "https://36kr.com/newsflashes/4107825616668164?f=rss"
+      ],
+      "url": "tech/archive/2026-12-11.html"
     }
   ]
 }
