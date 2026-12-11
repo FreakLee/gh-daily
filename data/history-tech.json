@@ -6002,6 +6002,25 @@
         "https://36kr.com/p/4104670314006277?f=rss"
       ],
       "url": "tech/archive/2026-12-10.html"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/langbot-app/LangBot",
+        "https://github.com/zed-industries/gpui",
+        "https://github.com/MiniMax-AI/minimax-code",
+        "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+        "https://github.com/QwenLM/Qwen-SVG",
+        "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+        "https://huggingface.co/papers/2612.05870",
+        "https://huggingface.co/papers/2612.14607",
+        "https://arxiv.org/abs/2612.15488v1",
+        "https://sspai.com/post/120288",
+        "https://36kr.com/newsflashes/4107058756797955?f=rss"
+      ],
+      "url": "tech/archive/2026-12-11.html"
     }
   ]
 }
