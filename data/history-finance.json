@@ -5102,6 +5102,22 @@
         "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
       ],
       "url": "finance/archive/2026-12-11.html"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "finance",
+      "mode": "daily",
+      "items": [
+        "https://wallstreetcn.com/articles/3787936",
+        "https://wallstreetcn.com/articles/3787939",
+        "https://wallstreetcn.com/articles/3787937",
+        "https://wallstreetcn.com/articles/3787940",
+        "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+        "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+        "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+        "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
+      ],
+      "url": "finance/archive/2026-12-12.html"
     }
   ]
 }
