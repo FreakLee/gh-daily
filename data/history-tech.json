@@ -6061,6 +6061,26 @@
         "https://36kr.com/newsflashes/4107823257782016?f=rss"
       ],
       "url": "tech/archive/2026-12-12.html"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/CopilotKit/OpenBot",
+        "https://github.com/twobirdsfly/Hentai-Park",
+        "https://github.com/BaaRai/ARTEX",
+        "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+        "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+        "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+        "https://huggingface.co/papers/2612.16851",
+        "https://huggingface.co/papers/2611.38678",
+        "https://arxiv.org/abs/2612.17340v1",
+        "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
+        "https://sspai.com/post/120297",
+        "https://36kr.com/newsflashes/4109061739841032?f=rss"
+      ],
+      "url": "tech/archive/2026-12-13.html"
     }
   ]
 }
