@@ -6100,6 +6100,26 @@
         "https://36kr.com/p/4111312497690112?f=rss"
       ],
       "url": "tech/archive/2026-12-14.html"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/heygen-com/hyperframes",
+        "https://github.com/AlexsJones/llmfit",
+        "https://github.com/openai/skills",
+        "https://gravitylinux.org/blog/m4-release/",
+        "https://tadhglewis.dev/github-sponsors-not-paid/",
+        "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+        "https://huggingface.co/papers/2612.16318",
+        "https://huggingface.co/papers/2612.17072",
+        "https://arxiv.org/abs/2612.19037v1",
+        "https://sspai.com/post/120675",
+        "https://sspai.com/post/120661",
+        "https://36kr.com/newsflashes/4112074762897157?f=rss"
+      ],
+      "url": "tech/archive/2026-12-14.html"
     }
   ]
 }
