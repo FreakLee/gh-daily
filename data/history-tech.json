@@ -6081,6 +6081,25 @@
         "https://36kr.com/newsflashes/4109061739841032?f=rss"
       ],
       "url": "tech/archive/2026-12-13.html"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/AlexsJones/llmfit",
+        "https://github.com/shiyu-coder/Kronos",
+        "https://github.com/abhinavxd/libredesk",
+        "https://science.caseyhandmer.com/alzheimers/",
+        "https://news.ycombinator.com/item?id=50872798",
+        "https://www.adriankrebs.ch/blog/white-christmas/",
+        "https://huggingface.co/papers/2612.17335",
+        "https://huggingface.co/papers/2612.17336",
+        "https://arxiv.org/abs/2612.17333v1",
+        "https://sspai.com/post/118271",
+        "https://36kr.com/p/4111312497690112?f=rss"
+      ],
+      "url": "tech/archive/2026-12-14.html"
     }
   ]
 }
