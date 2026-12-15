@@ -6120,6 +6120,26 @@
         "https://36kr.com/newsflashes/4112074762897157?f=rss"
       ],
       "url": "tech/archive/2026-12-14.html"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/horizon-rust/horizon",
+        "https://github.com/Alishahryar1/free-claude-code",
+        "https://github.com/Genymobile/scrcpy",
+        "https://api-docs.deepseek.com/zh-cn/updates/",
+        "https://openai.com/index/meet-skydive/",
+        "https://arm.jonpalmisc.com/?date=20261214",
+        "https://huggingface.co/papers/2612.18226",
+        "https://huggingface.co/papers/2612.18769",
+        "https://arxiv.org/abs/2612.19034v1",
+        "https://sspai.com/post/120610",
+        "https://sspai.com/post/120643",
+        "https://36kr.com/newsflashes/4112720939648772?f=rss"
+      ],
+      "url": "tech/archive/2026-12-15.html"
     }
   ]
 }

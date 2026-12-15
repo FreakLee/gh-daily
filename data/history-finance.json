@@ -5163,6 +5163,21 @@
         "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
       ],
       "url": "finance/archive/2026-12-14.html"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "finance",
+      "mode": "daily",
+      "items": [
+        "https://wallstreetcn.com/articles/3788090",
+        "https://wallstreetcn.com/articles/3788013",
+        "https://wallstreetcn.com/articles/3788078",
+        "https://wallstreetcn.com/articles/3788072",
+        "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
+        "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+        "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html"
+      ],
+      "url": "finance/archive/2026-12-15.html"
     }
   ]
 }
