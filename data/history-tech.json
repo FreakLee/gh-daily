@@ -6180,6 +6180,26 @@
         "https://36kr.com/newsflashes/4114136888166153?f=rss"
       ],
       "url": "tech/archive/2026-12-16.html"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/shanraisshan/claude-code-best-practice",
+        "https://github.com/mattpocock/skills",
+        "https://github.com/openai/plugins",
+        "https://github.com/lostfnm/hotd0g",
+        "https://blog.comma.ai/openpilot1.0/",
+        "https://openintelligence.foundation/protect-open-models/",
+        "https://huggingface.co/papers/2612.22573",
+        "https://huggingface.co/papers/2612.22951",
+        "https://arxiv.org/abs/2612.25148v1",
+        "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
+        "https://sspai.com/post/94969",
+        "https://36kr.com/newsflashes/4114799409006342?f=rss"
+      ],
+      "url": "tech/archive/2026-12-16.html"
     }
   ]
 }
