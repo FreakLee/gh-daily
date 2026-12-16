@@ -6160,6 +6160,26 @@
         "https://36kr.com/p/4113532254570243?f=rss"
       ],
       "url": "tech/archive/2026-12-16.html"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/mattpocock/skills",
+        "https://github.com/obra/superpowers",
+        "https://github.com/openai/plugins",
+        "https://github.com/lostfnm/hotd0g",
+        "https://news.ycombinator.com/item?id=50906074",
+        "https://jonathannen.com/principles-of-loop-engineering/",
+        "https://huggingface.co/papers/2612.21728",
+        "https://huggingface.co/papers/2612.18082",
+        "https://arxiv.org/abs/2612.22962v1",
+        "https://sspai.com/post/120727",
+        "https://sspai.com/post/120587",
+        "https://36kr.com/newsflashes/4114136888166153?f=rss"
+      ],
+      "url": "tech/archive/2026-12-16.html"
     }
   ]
 }
