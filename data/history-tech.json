@@ -6220,6 +6220,26 @@
         "https://36kr.com/newsflashes/4115557404821248?f=rss"
       ],
       "url": "tech/archive/2026-12-17.html"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/BitterSecurity/Decepticon",
+        "https://github.com/danieldaeschle/rusty-teams",
+        "https://github.com/jamwithai/production-agentic-rag-course",
+        "https://annas-archive.gl/",
+        "https://news.ycombinator.com/item?id=50927814",
+        "https://news.ycombinator.com/item?id=50927980",
+        "https://huggingface.co/papers/2612.11568",
+        "https://huggingface.co/papers/2612.21936",
+        "https://arxiv.org/abs/2612.27231v1",
+        "https://sspai.com/post/120850",
+        "https://sspai.com/post/120537",
+        "https://36kr.com/newsflashes/4115909588535049?f=rss"
+      ],
+      "url": "tech/archive/2026-12-17.html"
     }
   ]
 }
