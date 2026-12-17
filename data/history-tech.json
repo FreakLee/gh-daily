@@ -6200,6 +6200,26 @@
         "https://36kr.com/newsflashes/4114799409006342?f=rss"
       ],
       "url": "tech/archive/2026-12-16.html"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/BitterSecurity/Decepticon",
+        "https://github.com/danieldaeschle/rusty-teams",
+        "https://github.com/Zaneris/passenger",
+        "https://annas-archive.gl/",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "https://www.ownyourphone.org/",
+        "https://huggingface.co/papers/2612.23625",
+        "https://huggingface.co/papers/2612.15996",
+        "https://arxiv.org/abs/2612.25144v1",
+        "https://sspai.com/post/118379",
+        "https://sspai.com/post/120800",
+        "https://36kr.com/newsflashes/4115557404821248?f=rss"
+      ],
+      "url": "tech/archive/2026-12-17.html"
     }
   ]
 }
