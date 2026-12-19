@@ -6280,6 +6280,26 @@
         "https://36kr.com/newsflashes/4117296123596804?f=rss"
       ],
       "url": "tech/archive/2026-12-18.html"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/Leonxlnx/cinetic",
+        "https://github.com/php/php-src",
+        "https://github.com/vllm-project/vllm-ascend",
+        "https://murugappan.com/long-live-annas-archive/",
+        "https://project-elyx.github.io/ATor/",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "https://huggingface.co/papers/2612.23279",
+        "https://huggingface.co/papers/2612.28817",
+        "https://arxiv.org/abs/2612.29447v1",
+        "https://sspai.com/post/120995",
+        "https://sspai.com/prime/story/inside-release-notes-261218",
+        "https://36kr.com/p/4117580902551813?f=rss"
+      ],
+      "url": "tech/archive/2026-12-19.html"
     }
   ]
 }
