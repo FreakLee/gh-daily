@@ -6300,6 +6300,26 @@
         "https://36kr.com/p/4117580902551813?f=rss"
       ],
       "url": "tech/archive/2026-12-19.html"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/HKUDS/Vibe-Trading",
+        "https://github.com/immich-app/immich",
+        "https://github.com/sickn33/agentic-awesome-skills",
+        "https://twitter.com/mark_k/status/2134189805395120497",
+        "https://github.com/the-shop/mitnc",
+        "https://news.ycombinator.com/item?id=50962809",
+        "https://huggingface.co/papers/2612.25628",
+        "https://huggingface.co/papers/2612.29130",
+        "https://arxiv.org/abs/2612.29444v1",
+        "https://sspai.com/post/121048",
+        "https://sspai.com/prime/story/zhuanglesha-261219",
+        "https://36kr.com/newsflashes/4118921646526466?f=rss"
+      ],
+      "url": "tech/archive/2026-12-20.html"
     }
   ]
 }
