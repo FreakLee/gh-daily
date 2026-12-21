@@ -5308,6 +5308,17 @@
         "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html"
       ],
       "url": "finance/archive/2026-12-20.html"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "finance",
+      "mode": "daily",
+      "items": [
+        "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+        "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+        "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+      ],
+      "url": "finance/archive/2026-12-21.html"
     }
   ]
 }
