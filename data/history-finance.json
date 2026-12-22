@@ -5330,6 +5330,18 @@
         "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html"
       ],
       "url": "finance/archive/2026-12-21.html"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "finance",
+      "mode": "daily",
+      "items": [
+        "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+        "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+        "https://www.cnbc.com/2026/12/21/olympian-alleges-wrongful-prosecution-in-reflecting-pool-case.html",
+        "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+      ],
+      "url": "finance/archive/2026-12-22.html"
     }
   ]
 }
