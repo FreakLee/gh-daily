@@ -6455,6 +6455,26 @@
         "https://36kr.com/newsflashes/4125467609092611?f=rss"
       ],
       "url": "tech/archive/2026-12-24.html"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/ruvnet/RuView",
+        "https://github.com/vllm-project/vllm",
+        "https://github.com/n8n-io/n8n",
+        "https://eieio.games/shellvetica/",
+        "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+        "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+        "https://huggingface.co/papers/2612.37536",
+        "https://huggingface.co/papers/2612.39625",
+        "https://arxiv.org/abs/2612.39769v1",
+        "https://sspai.com/post/121024",
+        "https://sspai.com/post/121384",
+        "https://36kr.com/newsflashes/4125833017479686?f=rss"
+      ],
+      "url": "tech/archive/2026-12-24.html"
     }
   ]
 }
