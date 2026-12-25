@@ -6475,6 +6475,25 @@
         "https://36kr.com/newsflashes/4125833017479686?f=rss"
       ],
       "url": "tech/archive/2026-12-24.html"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/stablyai/orca",
+        "https://github.com/pingdotgg/t3code",
+        "https://github.com/anthropics/skills",
+        "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+        "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+        "https://news.ycombinator.com/item?id=51039205",
+        "https://huggingface.co/papers/2612.39766",
+        "https://huggingface.co/papers/2612.37079",
+        "https://sspai.com/post/121231",
+        "https://sspai.com/post/121329",
+        "https://36kr.com/newsflashes/4126885441837572?f=rss"
+      ],
+      "url": "tech/archive/2026-12-25.html"
     }
   ]
 }
