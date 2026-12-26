@@ -5436,6 +5436,21 @@
         "https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html"
       ],
       "url": "finance/archive/2026-12-25.html"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "finance",
+      "mode": "daily",
+      "items": [
+        "https://wallstreetcn.com/articles/3788957",
+        "https://wallstreetcn.com/articles/3788958",
+        "https://wallstreetcn.com/articles/3788948",
+        "https://wallstreetcn.com/articles/3788955",
+        "https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html",
+        "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
+        "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
+      ],
+      "url": "finance/archive/2026-12-26.html"
     }
   ]
 }

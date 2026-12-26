@@ -6514,6 +6514,26 @@
         "https://36kr.com/newsflashes/4127248976648960?f=rss"
       ],
       "url": "tech/archive/2026-12-25.html"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/thesysdev/openui",
+        "https://github.com/ccch1mneyyy/dsh-Go",
+        "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "https://freenet.org/about/news/freenet-1-0/",
+        "https://grugbrain.dev/",
+        "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+        "https://huggingface.co/papers/2612.41450",
+        "https://huggingface.co/papers/2612.41291",
+        "https://arxiv.org/abs/2612.41454v1",
+        "https://sspai.com/post/121577",
+        "https://sspai.com/post/121353",
+        "https://36kr.com/newsflashes/4127570968451846?f=rss"
+      ],
+      "url": "tech/archive/2026-12-26.html"
     }
   ]
 }
