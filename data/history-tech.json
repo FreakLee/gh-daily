@@ -6534,6 +6534,25 @@
         "https://36kr.com/newsflashes/4127570968451846?f=rss"
       ],
       "url": "tech/archive/2026-12-26.html"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/opendatalab/MinerU",
+        "https://github.com/meta/astryx",
+        "https://github.com/agegr/pi-web",
+        "https://news.ycombinator.com/item?id=51061881",
+        "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "https://namios.dev/#",
+        "https://huggingface.co/papers/2612.41368",
+        "https://huggingface.co/papers/2612.41443",
+        "https://arxiv.org/abs/2612.41450v1",
+        "https://sspai.com/post/121563",
+        "https://36kr.com/p/4128989116311297?f=rss"
+      ],
+      "url": "tech/archive/2026-12-27.html"
     }
   ]
 }
