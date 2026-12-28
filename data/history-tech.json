@@ -6571,6 +6571,26 @@
         "https://36kr.com/newsflashes/4131119604098564?f=rss"
       ],
       "url": "tech/archive/2026-12-28.html"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/Panniantong/Agent-Reach",
+        "https://github.com/Thysrael/Horizon",
+        "https://github.com/0x0funky/agent-sprite-forge",
+        "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+        "https://twitter.com/addyosmani/status/2137276318526148657",
+        "https://eprint.iacr.org/2026/3595",
+        "https://huggingface.co/papers/2612.41456",
+        "https://huggingface.co/papers/2612.34357",
+        "https://arxiv.org/abs/2612.41447v1",
+        "https://sspai.com/post/121230",
+        "https://sspai.com/post/121734",
+        "https://36kr.com/newsflashes/4131528861673216?f=rss"
+      ],
+      "url": "tech/archive/2026-12-28.html"
     }
   ]
 }
