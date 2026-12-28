@@ -6553,6 +6553,24 @@
         "https://36kr.com/p/4128989116311297?f=rss"
       ],
       "url": "tech/archive/2026-12-27.html"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/Panniantong/Agent-Reach",
+        "https://github.com/HeyPuter/everything",
+        "https://github.com/Thysrael/Horizon",
+        "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+        "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+        "https://eprint.iacr.org/2026/3595",
+        "https://huggingface.co/papers/2612.41441",
+        "https://huggingface.co/papers/2612.41454",
+        "https://sspai.com/post/121442",
+        "https://36kr.com/newsflashes/4131119604098564?f=rss"
+      ],
+      "url": "tech/archive/2026-12-28.html"
     }
   ]
 }
