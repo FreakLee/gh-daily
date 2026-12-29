@@ -6611,6 +6611,26 @@
         "https://36kr.com/newsflashes/4132529729594881?f=rss"
       ],
       "url": "tech/archive/2026-12-29.html"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/BitterSecurity/Decepticon",
+        "https://github.com/sergebulaev/linkedin-skills",
+        "https://github.com/lusor-ai/lusor",
+        "https://de-claude.net/",
+        "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+        "https://github.com/LayoutXML/Umber-Finch-check",
+        "https://huggingface.co/papers/2612.37610",
+        "https://huggingface.co/papers/2612.39241",
+        "https://arxiv.org/abs/2612.44685v1",
+        "https://sspai.com/post/120982",
+        "https://sspai.com/post/121835",
+        "https://36kr.com/newsflashes/4132971071842050?f=rss"
+      ],
+      "url": "tech/archive/2026-12-29.html"
     }
   ]
 }
