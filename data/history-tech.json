@@ -6631,6 +6631,26 @@
         "https://36kr.com/newsflashes/4132971071842050?f=rss"
       ],
       "url": "tech/archive/2026-12-29.html"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/pbakaus/impeccable",
+        "https://github.com/infiniflow/ragflow",
+        "https://github.com/mattpocock/skills",
+        "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "https://380kv.eu/",
+        "https://huggingface.co/papers/2612.44721",
+        "https://huggingface.co/papers/2612.45387",
+        "https://arxiv.org/abs/2612.45391v1",
+        "https://sspai.com/post/121846",
+        "https://sspai.com/post/121807",
+        "https://36kr.com/newsflashes/4133940236723716?f=rss"
+      ],
+      "url": "tech/archive/2026-12-30.html"
     }
   ]
 }

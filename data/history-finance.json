@@ -5526,6 +5526,22 @@
         "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html"
       ],
       "url": "finance/archive/2026-12-29.html"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "finance",
+      "mode": "daily",
+      "items": [
+        "https://wallstreetcn.com/articles/3789173",
+        "https://wallstreetcn.com/articles/3789167",
+        "https://wallstreetcn.com/articles/3789171",
+        "https://wallstreetcn.com/articles/3789121",
+        "https://www.cnbc.com/2026/12/29/trump-briefed-israeli-intelligence-cuba-drone-threat.html",
+        "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+        "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+        "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm"
+      ],
+      "url": "finance/archive/2026-12-30.html"
     }
   ]
 }
