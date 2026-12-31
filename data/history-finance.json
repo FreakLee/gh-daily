@@ -5558,6 +5558,22 @@
         "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm"
       ],
       "url": "finance/archive/2026-12-30.html"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "finance",
+      "mode": "daily",
+      "items": [
+        "https://wallstreetcn.com/articles/3789271",
+        "https://wallstreetcn.com/articles/3789267",
+        "https://wallstreetcn.com/articles/3789207",
+        "https://wallstreetcn.com/articles/3789263",
+        "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+        "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+        "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+      ],
+      "url": "finance/archive/2026-12-31.html"
     }
   ]
 }
