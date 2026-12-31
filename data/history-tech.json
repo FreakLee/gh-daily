@@ -6691,6 +6691,26 @@
         "https://36kr.com/newsflashes/4135373980820996?f=rss"
       ],
       "url": "tech/archive/2026-12-31.html"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/togg53192-cmd/jailbreaks",
+        "https://github.com/coreyhaines31/marketingskills",
+        "https://github.com/cursor/plugins",
+        "https://news.ycombinator.com/item?id=51090202",
+        "https://ladybird.org/posts/windows-alpha/",
+        "https://www.jonathanlhuang.com/llms/",
+        "https://huggingface.co/papers/2612.47191",
+        "https://huggingface.co/papers/2612.43775",
+        "https://arxiv.org/abs/2612.49157v1",
+        "https://sspai.com/post/121822",
+        "https://sspai.com/post/121983",
+        "https://36kr.com/newsflashes/4135756964865793?f=rss"
+      ],
+      "url": "tech/archive/2026-12-31.html"
     }
   ]
 }

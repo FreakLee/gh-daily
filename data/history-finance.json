@@ -5574,6 +5574,22 @@
         "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
       ],
       "url": "finance/archive/2026-12-31.html"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "finance",
+      "mode": "daily",
+      "items": [
+        "https://wallstreetcn.com/articles/3789286",
+        "https://wallstreetcn.com/articles/3789298",
+        "https://wallstreetcn.com/articles/3789293",
+        "https://wallstreetcn.com/articles/3789278",
+        "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html",
+        "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html",
+        "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+      ],
+      "url": "finance/archive/2026-12-31.html"
     }
   ]
 }
