@@ -6731,6 +6731,26 @@
         "https://36kr.com/newsflashes/4136135660185094?f=rss"
       ],
       "url": "tech/archive/2027-01-01.html"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/soxoj/maigret",
+        "https://github.com/bytedance/deer-flow",
+        "https://github.com/KeygraphHQ/shannon",
+        "https://spacexsi.com/news/grok-5",
+        "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "https://river.ai/river-1-base",
+        "https://huggingface.co/papers/2612.48479",
+        "https://huggingface.co/papers/2612.51192",
+        "https://arxiv.org/abs/2612.51184v1",
+        "https://sspai.com/post/122084",
+        "https://sspai.com/post/121840",
+        "https://36kr.com/newsflashes/4137175671842563?f=rss"
+      ],
+      "url": "tech/archive/2027-01-01.html"
     }
   ]
 }
