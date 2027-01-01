@@ -5590,6 +5590,21 @@
         "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
       ],
       "url": "finance/archive/2026-12-31.html"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "finance",
+      "mode": "daily",
+      "items": [
+        "https://wallstreetcn.com/articles/3789302",
+        "https://wallstreetcn.com/articles/3789355",
+        "https://wallstreetcn.com/articles/3789352",
+        "https://wallstreetcn.com/articles/3789349",
+        "https://www.cnbc.com/2026/12/31/planning-commission-approves-trumps-dc-golf-course-despite-opposition.html",
+        "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+        "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+      ],
+      "url": "finance/archive/2027-01-01.html"
     }
   ]
 }

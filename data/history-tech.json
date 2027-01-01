@@ -6711,6 +6711,26 @@
         "https://36kr.com/newsflashes/4135756964865793?f=rss"
       ],
       "url": "tech/archive/2026-12-31.html"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/soxoj/maigret",
+        "https://github.com/bytedance/deer-flow",
+        "https://github.com/KeygraphHQ/shannon",
+        "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+        "https://news.ycombinator.com/item?id=51130763",
+        "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "https://huggingface.co/papers/2612.47164",
+        "https://huggingface.co/papers/2612.48821",
+        "https://arxiv.org/abs/2612.49156v1",
+        "https://sspai.com/post/122084",
+        "https://sspai.com/post/121840",
+        "https://36kr.com/newsflashes/4136135660185094?f=rss"
+      ],
+      "url": "tech/archive/2027-01-01.html"
     }
   ]
 }
