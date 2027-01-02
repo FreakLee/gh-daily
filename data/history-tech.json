@@ -6751,6 +6751,25 @@
         "https://36kr.com/newsflashes/4137175671842563?f=rss"
       ],
       "url": "tech/archive/2027-01-01.html"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "tech",
+      "mode": "daily",
+      "items": [
+        "https://github.com/LadybirdBrowser/ladybird",
+        "https://github.com/huggingface/speech-to-speech",
+        "https://github.com/unslothai/unsloth",
+        "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+        "https://microsoft.github.io/TRELLIS.3/",
+        "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+        "https://huggingface.co/papers/2612.44359",
+        "https://huggingface.co/papers/2612.39189",
+        "https://arxiv.org/abs/2612.51164v1",
+        "https://sspai.com/post/122079",
+        "https://36kr.com/p/4137741513877249?f=rss"
+      ],
+      "url": "tech/archive/2027-01-02.html"
     }
   ]
 }

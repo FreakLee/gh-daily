@@ -5620,6 +5620,21 @@
         "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
       ],
       "url": "finance/archive/2027-01-01.html"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "finance",
+      "mode": "daily",
+      "items": [
+        "https://wallstreetcn.com/articles/3789378",
+        "https://wallstreetcn.com/articles/3789381",
+        "https://wallstreetcn.com/articles/3789380",
+        "https://wallstreetcn.com/articles/3789373",
+        "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+        "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
+        "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+      ],
+      "url": "finance/archive/2027-01-02.html"
     }
   ]
 }
